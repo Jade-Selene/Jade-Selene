@@ -29,7 +29,7 @@
 </div>
 
 ```text
-  name       » Jade
+  name       » Selene
   status     » learning, building, occasionally debugging my life
   interests  » software, hardware, AI & competitive gaming
   current    » turning curious ideas into real things
@@ -51,8 +51,6 @@ I like making things useful, figuring out the details, and giving my projects a 
     </td>
     <td align="center" width="33%">
       <h3>⌨️</h3>
-      <b>Hardware & systems</b><br/>
-      Keyboards, drivers, customisation, and exploring the line between bits and bytes.
     </td>
     <td align="center" width="33%">
       <h3>🪄</h3>
@@ -64,7 +62,6 @@ I like making things useful, figuring out the details, and giving my projects a 
 
 ### ♡ currently creating & exploring
 
-- <img src="https://img.shields.io/badge/01-hardware-DF9FC1?style=flat-square" /> **Keyboard / driver experiments** — custom features, configuration, monitoring, and thoughtful CS2 integrations.
 - <img src="https://img.shields.io/badge/02-experiment-BAA6E5?style=flat-square" /> **A little virtual entity** — exploring how a digital presence can develop through experience, reflection, and change.
 - <img src="https://img.shields.io/badge/03-systems-9CB9D8?style=flat-square" /> **Software & systems** — learning by building, testing ideas, and finding out what makes things tick.
 
